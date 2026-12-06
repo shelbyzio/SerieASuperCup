@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Serie A Community Tournament Hub</title>
+    <title>Serie A - 15-Team Tournament Hub</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -19,7 +19,7 @@
         <div class="max-w-7xl mx-auto px-3 py-3 flex flex-row justify-between items-center gap-2">
             <div class="flex items-center gap-2">
                 <div class="bg-blue-600 p-1 rounded-lg h-9 w-9 overflow-hidden flex items-center justify-center shadow">
-                    <img src="https://upload.wikimedia.org/wikipedia/en/e/e1/Serie_A_logo_%282019%29.svg" alt="Serie A" class="h-full w-full object-contain filter brightness-0 invert" crossorigin="anonymous">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/e/e1/Serie_A_logo_%282019%29.svg" alt="Serie A" class="h-full w-full object-contain filter brightness-0 invert" >
                 </div>
                 <div>
                     <h1 class="text-sm font-black text-blue-900 tracking-wider">SERIE <span class="text-blue-600">A</span></h1>
@@ -44,7 +44,7 @@
                 <div class="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center text-blue-600">
                     <i class="fa-solid fa-shield-halved text-sm"></i>
                 </div>
-                <div><span class="text-[8px] text-slate-400 block uppercase font-bold">Teams</span><span class="text-sm font-black text-slate-800">12</span></div>
+                <div><span class="text-[8px] text-slate-400 block uppercase font-bold">Teams</span><span class="text-sm font-black text-slate-800">15</span></div>
             </div>
             <div class="bg-white border border-slate-200 p-3 rounded-xl flex items-center gap-3 shadow-sm">
                 <div class="w-8 h-8 rounded-lg bg-emerald-50 flex items-center justify-center text-emerald-600">
@@ -132,121 +132,123 @@
 
     <script>
         const TEAMS_LIST = [
-           { id: "INT", name: "Inter Milan", logo: "https://upload.wikimedia.org/wikipedia/commons/0/05/FC_Internazionale_Milano_2021.svg", telegram: "https://t.me/zayd0408" },
-           { id: "ACM", name: "AC Milan", logo: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Logo_AC_Milan.svg", telegram: "https://t.me/channyein199" },
-           { id: "ROM", name: "Roma", logo: "https://upload.wikimedia.org/wikipedia/en/f/f7/AS_Roma_Logo_2017.svg", telegram: "https://t.me/Garniya" },
-           { id: "JUV", name: "Juventus", logo: "https://upload.wikimedia.org/wikipedia/commons/b/bc/Juventus_FC_2017_icon_%28black%29.svg", telegram: "https://t.me/minkhant090" },
-           { id: "FIO", name: "Fiorentina", logo: "https://upload.wikimedia.org/wikipedia/en/b/ba/ACF_Fiorentina_logo.svg", telegram: "https://t.me/TheinWinn2000" },
-           { id: "COM", name: "Como", logo: "https://upload.wikimedia.org/wikipedia/en/b/b3/Como_1907_logo.svg", telegram: "https://t.me/Sakmkl" },
-           { id: "VER", name: "Verona", logo: "https://upload.wikimedia.org/wikipedia/en/3/3d/Hell%C3%A1s_Verona_FC_logo_2020.svg", telegram: "https://t.me/zinlin18" },
-           { id: "NAP", name: "Napoli", logo: "https://upload.wikimedia.org/wikipedia/commons/2/28/SSC_Napoli_Logo_2024.svg", telegram: "https://t.me/khant200455" },
-           { id: "TOR", name: "Torino", logo: "https://upload.wikimedia.org/wikipedia/en/2/2a/Torino_FC_Logo.svg", telegram: "https://t.me/htetwaiaung21112002" },
-           { id: "LAZ", name: "Lazio", logo: "https://upload.wikimedia.org/wikipedia/en/e/e0/S.S._Lazio_badge.svg", telegram: "https://t.me/aungnayzan" },
-           { id: "PAR", name: "Parma", logo: "https://upload.wikimedia.org/wikipedia/en/6/6f/Parma_Calcio_1913_logo.svg", telegram: "https://t.me/Aungpyinnyar" },
-           { id: "MON", name: "Monza", logo: "https://upload.wikimedia.org/wikipedia/en/9/91/AC_Monza_crest.svg", telegram: "https://t.me/AungZinPhyo1992" }
-        ];
+    {
+        "id": "LAZ",
+        "name": "Lazio",
+        "player": "pen quin",
+        "telegram": "https://t.me/penguin3244",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/e/e0/S.S._Lazio_badge.svg"
+    },
+    {
+        "id": "ROM",
+        "name": "AS Roma",
+        "player": "hazuki",
+        "telegram": "https://t.me/itzz_Hazuki",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/f/f7/AS_Roma_Logo_2017.svg"
+    },
+    {
+        "id": "INT",
+        "name": "Inter Milan",
+        "player": "ko ther aye",
+        "telegram": "https://t.me/frank_live_with_lonely_life",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/0/05/FC_Internazionale_Milano_2021.svg"
+    },
+    {
+        "id": "ACM",
+        "name": "AC Milan",
+        "player": "clovier",
+        "telegram": "https://t.me/clovier123",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Logo_AC_Milan.svg"
+    },
+    {
+        "id": "COM",
+        "name": "Como",
+        "player": "best brother",
+        "telegram": "https://t.me/Seinmg",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/b/b3/Como_1907_logo.svg"
+    },
+    {
+        "id": "FRO",
+        "name": "Frosinone",
+        "player": "razien",
+        "telegram": "https://t.me/Raizen1233",
+        "logo": "https://media.api-sports.io/football/teams/512.png"
+    },
+    {
+        "id": "JUV",
+        "name": "Juventus",
+        "player": "Zio",
+        "telegram": "https://t.me/Profit_Zio",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Juventus_FC_2017_icon_%28black%29.svg"
+    },
+    {
+        "id": "NAP",
+        "name": "Napoli",
+        "player": "Steve",
+        "telegram": "https://t.me/steve_johnaton",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/2/28/SSC_Napoli_Logo_2024.svg"
+    },
+    {
+        "id": "BOL",
+        "name": "Bologna",
+        "player": "eco",
+        "telegram": "https://t.me/SonyaMuller_R09",
+        "logo": "https://media.api-sports.io/football/teams/500.png"
+    },
+    {
+        "id": "ATA",
+        "name": "Atalanta",
+        "player": "Qweei",
+        "telegram": "",
+        "logo": "https://media.api-sports.io/football/teams/499.png"
+    },
+    {
+        "id": "TOR",
+        "name": "Torino",
+        "player": "thiha naing",
+        "telegram": "https://t.me/Sweet19219",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/2/2a/Torino_FC_Logo.svg"
+    },
+    {
+        "id": "PAR",
+        "name": "Parma",
+        "player": "khant",
+        "telegram": "https://t.me/Khant43216",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/6/6f/Parma_Calcio_1913_logo.svg"
+    },
+    {
+        "id": "VEN",
+        "name": "Venezia",
+        "player": "p",
+        "telegram": "https://t.me/Apood01930",
+        "logo": "https://media.api-sports.io/football/teams/517.png"
+    },
+    {
+        "id": "MON",
+        "name": "Monza",
+        "player": "lin khant",
+        "telegram": "https://t.me/linkhant003",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/9/91/AC_Monza_crest.svg"
+    },
+    {
+        "id": "FIO",
+        "name": "Fiorentina",
+        "player": "Alex",
+        "telegram": "https://t.me/Kt7789",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/b/ba/ACF_Fiorentina_logo.svg"
+    }
+];
 
-        let fixtures = [], currentViewingMatchday = 10, TOTAL_ROUNDS = 11;
+        let fixtures = [], currentViewingMatchday = 0, TOTAL_ROUNDS = TEAMS_LIST.length;
         let standingsData = [];
-        let RESULTS = {
-            0: [
-                { home: "INT", away: "MON", hs: 5, as: 0 },
-                { home: "ACM", away: "PAR", hs: 0, as: 3 },
-                { home: "ROM", away: "LAZ", hs: 1, as: 6 },
-                { home: "JUV", away: "TOR", hs: 6, as: 5 },
-                { home: "FIO", away: "NAP", hs: 1, as: 5 },
-                { home: "COM", away: "VER", hs: 8, as: 1 }
-            ],
-            1: [
-                { home: "ACM", away: "MON", hs: 3, as: 0 },
-                { home: "ROM", away: "INT", hs: 0, as: 3 },
-                { home: "JUV", away: "PAR", hs: 8, as: 0 },
-                { home: "FIO", away: "LAZ", hs: 1, as: 3 },
-                { home: "COM", away: "TOR", hs: 3, as: 1 },
-                { home: "VER", away: "NAP", hs: 0, as: 6 }
-            ],
-            2: [
-                { home: "ROM", away: "MON", hs: 2, as: 1 },
-                { home: "JUV", away: "ACM", hs: 8, as: 1 },
-                { home: "FIO", away: "INT", hs: 2, as: 2 },
-                { home: "COM", away: "PAR", hs: 6, as: 1 },
-                { home: "VER", away: "LAZ", hs: 1, as: 6 },
-                { home: "NAP", away: "TOR", hs: 1, as: 3 }
-            ],
-            3: [
-                { home: "JUV", away: "MON", hs: 3, as: 0 },
-                { home: "VER", away: "INT", hs: 0, as: 9 },
-                { home: "TOR", away: "LAZ", hs: 0, as: 3 },
-                { home: "FIO", away: "ROM", hs: 1, as: 1 },
-                { home: "COM", away: "ACM", hs: 5, as: 1 },
-                { home: "NAP", away: "PAR", hs: 7, as: 0 }
-            ],
-            4: [
-                { home: "FIO", away: "MON", hs: 3, as: 0 },
-                { home: "COM", away: "JUV", hs: 3, as: 2 },
-                { home: "VER", away: "ROM", hs: 1, as: 4 },
-                { home: "NAP", away: "ACM", hs: 8, as: 0 },
-                { home: "TOR", away: "INT", hs: 2, as: 3 },
-                { home: "LAZ", away: "PAR", hs: 3, as: 0 }
-            ],
-            5: [
-                { home: "COM", away: "MON", hs: 3, as: 0 },
-                { home: "VER", away: "FIO", hs: 1, as: 4 },
-                { home: "NAP", away: "JUV", hs: 2, as: 1 },
-                { home: "TOR", away: "ROM", hs: 2, as: 1 },
-                { home: "LAZ", away: "ACM", hs: 7, as: 0 },
-                { home: "PAR", away: "INT", hs: 1, as: 5 }
-            ],
-            6: [
-                { home: "VER", away: "MON", hs: 3, as: 0 },
-                { home: "NAP", away: "COM", hs: 3, as: 3 },
-                { home: "TOR", away: "FIO", hs: 3, as: 0 },
-                { home: "LAZ", away: "JUV", hs: 0, as: 3 },
-                { home: "PAR", away: "ROM", hs: 0, as: 3 },
-                { home: "INT", away: "ACM", hs: 8, as: 1 }
-            ],
-            7: [
-                { home: "NAP", away: "MON", hs: 8, as: 1 },
-                { home: "TOR", away: "VER", hs: 7, as: 1 },
-                { home: "LAZ", away: "COM", hs: 1, as: 3 },
-                { home: "PAR", away: "FIO", hs: 1, as: 1 },
-                { home: "INT", away: "JUV", hs: 5, as: 2 },
-                { home: "ACM", away: "ROM", hs: 0, as: 7 }
-            ],
-            8: [
-                { home: "TOR", away: "MON", hs: 3, as: 0 },
-                { home: "LAZ", away: "NAP", hs: 0, as: 3 },
-                { home: "PAR", away: "VER", hs: "", as: "" },
-                { home: "INT", away: "COM", hs: 4, as: 3 },
-                { home: "ACM", away: "FIO", hs: 0, as: 4 },
-                { home: "ROM", away: "JUV", hs: 4, as: 3 }
-            ],
-            // Round 10 results (Index 9)
-            9: [
-                { home: "LAZ", away: "MON", hs: 3, as: 0 },
-                { home: "PAR", away: "TOR", hs: 3, as: 13 },
-                { home: "INT", away: "NAP", hs: 1, as: 5 },
-                { home: "ACM", away: "VER", hs: 4, as: 4 },
-                { home: "ROM", away: "COM", hs: 3, as: 0 },
-                { home: "JUV", away: "FIO", hs: 0, as: 6 }
-            ],
-            // Round 11 results (Index 10)
-            10: [
-                { home: "PAR", away: "MON", hs: 3, as: 0 },
-                { home: "INT", away: "LAZ", hs: 3, as: 0 },
-                { home: "ACM", away: "TOR", hs: 1, as: 5 },
-                { home: "ROM", away: "NAP", hs: 2, as: 2 },
-                { home: "JUV", away: "VER", hs: 8, as: 1 },
-                { home: "FIO", away: "COM", hs: 2, as: 3 }
-            ]
-        };
+        let RESULTS = {};
 
         window.onload = function() {
             generateFixedRoundRobinFixtures();
             renderMatchdaySelector();
 
             try {
-                const saved = localStorage.getItem('serie_a_tournament_results');
+                const saved = localStorage.getItem('serie_a_15_team_v2_local');
                 if (saved) {
                     const parsed = JSON.parse(saved);
                     RESULTS = { ...RESULTS, ...parsed };
@@ -286,16 +288,17 @@
         };
 
         function generateFixedRoundRobinFixtures() {
-            const numTeams = TEAMS_LIST.length;
             fixtures = [];
-            for (let round = 0; round < numTeams - 1; round++) {
-                const roundMatches = [];
-                for (let i = 0; i < numTeams / 2; i++) {
-                    const home = (round + i) % (numTeams - 1);
-                    const away = (i === 0) ? numTeams - 1 : (numTeams - 1 - i + round) % (numTeams - 1);
-                    roundMatches.push({ home: TEAMS_LIST[home].id, away: TEAMS_LIST[away].id });
+            const rotation = TEAMS_LIST.map(t => t.id);
+            if (rotation.length % 2) rotation.push(null);
+            for (let round = 0; round < rotation.length - 1; round++) {
+                const matches = [];
+                for (let i = 0; i < rotation.length / 2; i++) {
+                    const home = rotation[i], away = rotation[rotation.length - 1 - i];
+                    if (home && away) matches.push({ home, away });
                 }
-                fixtures.push(roundMatches);
+                fixtures.push(matches);
+                rotation.splice(1, 0, rotation.pop());
             }
         }
 
@@ -304,7 +307,7 @@
             container.innerHTML = '';
             for (let r = 0; r < TOTAL_ROUNDS; r++) {
                 const btn = document.createElement('button');
-                btn.className = `flex-shrink-0 px-3 py-1 rounded-lg font-bold text-[10px] border ${r === currentViewingMatchday ? 'bg-blue-600 text-white border-blue-600 shadow-sm' : 'bg-slate-50 text-slate-600 border-slate-200'}`;
+                btn.className = `flex-shrink-0 px-3 py-1 rounded-lg font-bold text-[10px] border ${r === 0 ? 'bg-blue-600 text-white border-blue-600 shadow-sm' : 'bg-slate-50 text-slate-600 border-slate-200'}`;
                 btn.innerText = `R${r + 1}`;
                 btn.onclick = () => { 
                     currentViewingMatchday = r; 
@@ -322,27 +325,42 @@
             if(!container) return;
             container.innerHTML = '';
             document.getElementById('fixture-round-title').innerText = `ROUND ${currentViewingMatchday + 1}`;
+            const roundData = fixtures[currentViewingMatchday];
             const roundResults = RESULTS[currentViewingMatchday] || [];
-            const roundData = roundResults.length > 0 ? roundResults : (fixtures[currentViewingMatchday] || []);
-
+            
             roundData.forEach(match => {
                 const h = TEAMS_LIST.find(t => t.id === match.home), a = TEAMS_LIST.find(t => t.id === match.away);
-                if(!h || !a) return;
-                const res = roundResults.find(r => r.home === h.id && r.away === a.id) || match;
-
+                const res = roundResults.find(r => r.home === h.id && r.away === a.id);
+                
                 let scoreDisplay = '<span class="text-blue-600 font-black text-[10px] w-[20%] text-center">VS</span>';
                 if (res && res.hs !== undefined && res.hs !== null && res.hs !== "") {
-                    scoreDisplay = `<span class="text-blue-900 font-bold text-xs w-[20%] text-center bg-blue-50 py-1 rounded border border-blue-100">${res.hs} - ${res.as}</span>`;
+                    scoreDisplay = `<span class="text-slate-800 font-bold text-xs w-[20%] text-center">${res.hs} - ${res.as}</span>`;
                 }
 
                 const card = document.createElement('div');
-                card.className = "bg-white border border-slate-200 rounded-xl p-3 flex items-center justify-between shadow-sm";
+                card.className = "bg-white border border-slate-200 rounded-xl p-3 flex items-center justify-between shadow-sm hover:border-blue-300 transition";
                 card.innerHTML = `
-                    <div class="flex items-center gap-2 w-[40%]" style="min-width: 0;"><img src="${h.logo}" class="w-8 h-8 object-contain flex-shrink-0" crossorigin="anonymous"><a href="${h.telegram}" target="_blank" class="text-xs font-bold text-slate-800 truncate hover:text-blue-600">${h.name}</a></div>
+                    <div class="flex items-center gap-2 w-[40%]"><img src="${h.logo}" class="w-8 h-8 object-contain" ><a ${h.telegram ? `href="${h.telegram}" target="_blank" rel="noopener noreferrer"` : 'aria-disabled="true"'} class="text-xs font-bold truncate text-slate-800 hover:text-blue-600">${h.name}<span class="block text-[10px] text-slate-500 font-normal">${h.player}</span></a></div>
                     ${scoreDisplay}
-                    <div class="flex items-center gap-2 w-[40%] justify-end" style="min-width: 0;"><a href="${a.telegram}" target="_blank" class="text-xs font-bold text-slate-800 truncate hover:text-blue-600 text-right">${a.name}</a><img src="${a.logo}" class="w-8 h-8 object-contain flex-shrink-0" crossorigin="anonymous"></div>`;
+                    <div class="flex items-center gap-2 w-[40%] justify-end"><a ${a.telegram ? `href="${a.telegram}" target="_blank" rel="noopener noreferrer"` : 'aria-disabled="true"'} class="text-xs font-bold truncate text-slate-800 hover:text-blue-600 text-right">${a.name}<span class="block text-[10px] text-slate-500 font-normal">${a.player}</span></a><img src="${a.logo}" class="w-8 h-8 object-contain" ></div>`;
                 container.appendChild(card);
             });
+            const playing = new Set(roundData.flatMap(m => [m.home, m.away]));
+            const bye = TEAMS_LIST.find(t => !playing.has(t.id));
+            if (bye) {
+                const note = document.createElement('div');
+                note.className = 'bg-amber-50 border-2 border-amber-400 rounded-xl p-4 flex items-center gap-3 shadow-sm';
+                note.innerHTML = `
+                    <div class="bg-amber-400/15 rounded-lg p-2 shrink-0"><img src="${bye.logo}" alt="" class="w-10 h-10 object-contain"></div>
+                    <div class="flex-1 min-w-0">
+                        <div class="text-[11px] font-black tracking-wider text-amber-700 uppercase"><i class="fa-solid fa-calendar-day mr-1"></i> ROUND ${currentViewingMatchday + 1} · BYE / REST DAY</div>
+                        <div class="text-base font-black text-slate-900">${bye.name}</div>
+                        <div class="text-sm font-semibold text-amber-800">${bye.player}</div>
+                        <div class="text-[11px] text-amber-900 mt-1">ဒီ Round မှာ ကစားရန်မလိုပါ</div>
+                    </div>
+                    <span class="shrink-0 rounded-md bg-amber-400 text-[#332008] px-2 py-1 text-xs font-black">BYE</span>`;
+                container.appendChild(note);
+            }
         }
 
         function updateStandingsTable() {
@@ -352,7 +370,7 @@
             tbody.innerHTML = sorted.map((t, i) => `
                 <tr class="hover:bg-blue-50/50">
                     <td class="py-3 px-2 font-bold text-slate-500">${i+1}</td>
-                    <td class="text-left py-3 pl-2"><a href="${t.telegram}" target="_blank" class="flex items-center gap-2"><img src="${t.logo}" class="w-5 h-5 object-contain flex-shrink-0" crossorigin="anonymous"><span class="font-bold text-slate-900 truncate">${t.name}</span></a></td>
+                    <td class="text-left py-3 pl-2"><a ${t.telegram ? `href="${t.telegram}" target="_blank" rel="noopener noreferrer"` : 'aria-disabled="true"'} class="flex items-center gap-2"><img src="${t.logo}" class="w-5 h-5 object-contain flex-shrink-0" ><span class="font-bold text-slate-900 truncate">${t.name}<span class="block text-[9px] text-slate-500">${t.player}</span></span></a></td>
                     <td class="py-3">${t.mp}</td><td class="py-3">${t.w}</td><td class="py-3">${t.d}</td><td class="py-3">${t.l}</td>
                     <td class="py-3 hidden sm:table-cell">${t.gf}</td><td class="py-3 hidden sm:table-cell">${t.ga}</td>
                     <td class="py-3">${t.gd}</td><td class="py-3 font-black text-blue-600 text-xs">${t.pts}</td>
@@ -412,12 +430,11 @@
             const roundIdx = parseInt(document.getElementById('admin-round-select').value);
             const container = document.getElementById('admin-matches-container');
             container.innerHTML = '';
+            const roundData = fixtures[roundIdx];
             const roundResults = RESULTS[roundIdx] || [];
-            const roundData = roundResults.length > 0 ? roundResults : (fixtures[roundIdx] || []);
 
             roundData.forEach((match) => {
                 const h = TEAMS_LIST.find(t => t.id === match.home), a = TEAMS_LIST.find(t => t.id === match.away);
-                if (!h || !a) return;
                 const res = roundResults.find(r => r.home === h.id && r.away === a.id) || { home: h.id, away: a.id, hs: '', as: '' };
 
                 const row = document.createElement('div');
@@ -461,7 +478,7 @@
             updateStandingsTable();
 
             try {
-                localStorage.setItem('serie_a_tournament_results', JSON.stringify(RESULTS));
+                localStorage.setItem('serie_a_15_team_v2_local', JSON.stringify(RESULTS));
                 closeAdminModal();
             } catch(err) {
                 console.error("Error saving to LocalStorage:", err);
