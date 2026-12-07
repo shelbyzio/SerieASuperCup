@@ -137,7 +137,7 @@
         "name": "Lazio",
         "player": "pen quin",
         "telegram": "https://t.me/penguin3244",
-        "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/ce/S.S._Lazio_badge.svg/1280px-S.S._Lazio_badge.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+        "logo": "https://upload.wikimedia.org/wikipedia/en/e/e0/S.S._Lazio_badge.svg"
     },
     {
         "id": "ROM",
@@ -241,7 +241,19 @@
 
         let fixtures = [], currentViewingMatchday = 0, TOTAL_ROUNDS = TEAMS_LIST.length;
         let standingsData = [];
+        const FIXED_RESULTS = [
+            { home: 'ROM', away: 'FIO', hs: 0, as: 3 },
+            { home: 'ACM', away: 'VEN', hs: 3, as: 0 },
+            { home: 'COM', away: 'PAR', hs: 3, as: 0 },
+            { home: 'FRO', away: 'TOR', hs: 2, as: 5 },
+            { home: 'JUV', away: 'ATA', hs: 3, as: 1 },
+            { home: 'NAP', away: 'BOL', hs: 1, as: 10 }
+        ];
         let RESULTS = {};
+        function enforceFixedResults() {
+            const existing = Array.isArray(RESULTS[0]) ? RESULTS[0] : [];
+            RESULTS[0] = [...existing.filter(r => !FIXED_RESULTS.some(f => f.home === r.home && f.away === r.away)), ...FIXED_RESULTS.map(f => ({ ...f }))];
+        }
 
         window.onload = function() {
             generateFixedRoundRobinFixtures();
@@ -263,6 +275,7 @@
         };
 
         function processAllResults() {
+            enforceFixedResults();
             standingsData = TEAMS_LIST.map(t => ({ ...t, mp: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0, gd: 0, pts: 0 }));
             Object.values(RESULTS).forEach(round => {
                 if (!round) return;
@@ -437,14 +450,15 @@
                 const h = TEAMS_LIST.find(t => t.id === match.home), a = TEAMS_LIST.find(t => t.id === match.away);
                 const res = roundResults.find(r => r.home === h.id && r.away === a.id) || { home: h.id, away: a.id, hs: '', as: '' };
 
+                const locked = roundIdx === 0 && FIXED_RESULTS.some(f => f.home === h.id && f.away === a.id);
                 const row = document.createElement('div');
                 row.className = "bg-slate-50 p-2.5 rounded-xl border border-slate-200 flex items-center justify-between gap-2";
                 row.innerHTML = `
                     <div class="text-xs font-bold text-slate-800 w-[38%] truncate text-right">${h.name}</div>
                     <div class="flex items-center gap-1 w-[24%] justify-center">
-                        <input type="number" min="0" data-home="${h.id}" data-away="${a.id}" class="hs-input w-10 bg-white border border-slate-300 rounded text-center text-xs font-bold py-1 text-slate-800 focus:outline-none focus:border-blue-600" value="${res.hs !== undefined ? res.hs : ''}">
+                        <input ${locked ? 'disabled title="Fixed result"' : ''} type="number" min="0" data-home="${h.id}" data-away="${a.id}" class="hs-input w-10 bg-white border border-slate-300 rounded text-center text-xs font-bold py-1 text-slate-800 focus:outline-none focus:border-blue-600" value="${res.hs !== undefined ? res.hs : ''}">
                         <span class="text-slate-400">-</span>
-                        <input type="number" min="0" data-home="${h.id}" data-away="${a.id}" class="as-input w-10 bg-white border border-slate-300 rounded text-center text-xs font-bold py-1 text-slate-800 focus:outline-none focus:border-blue-600" value="${res.as !== undefined ? res.as : ''}">
+                        <input ${locked ? 'disabled title="Fixed result"' : ''} type="number" min="0" data-home="${h.id}" data-away="${a.id}" class="as-input w-10 bg-white border border-slate-300 rounded text-center text-xs font-bold py-1 text-slate-800 focus:outline-none focus:border-blue-600" value="${res.as !== undefined ? res.as : ''}">
                     </div>
                     <div class="text-xs font-bold text-slate-800 w-[38%] truncate">${a.name}</div>
                 `;
